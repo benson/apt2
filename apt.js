@@ -4257,13 +4257,16 @@ void main(){
       light+=c*vec3(.84,.93,1.)*fridge*1.8*exp(-3.*d2(P-vec3(-3.18,1.1,-.75)));
     }
     float fres=pow(1.-sat(dot(n,v)),4.);
-    vec3 specLight=vec3(.25,.30,.37)*(.12+min(.84,bounce*1.7)+day*.55)*(.22+sat(.5+.5*q.y));
+    // Ambient reflections follow the light actually in the room: the lamps'
+    // bounce plus whatever daylight gets past the blinds, not the clock.
+    vec3 specLight=(vec3(.25,.30,.37)*min(.84,bounce*1.7)+indirect*2.4)*(.22+sat(.5+.5*q.y));
     float ray=(window.x-P.x)/(abs(q.x)<.001?.001:q.x);
     vec3 ref=P+q*ray;
     float win=1.-smoothstep(.3,.31+r*1.35,abs(abs(ref.z-.075)-.725));
     win*=1.-smoothstep(.64,.65+r*1.55,abs(ref.y-1.69));
     if(ray>0.)specLight+=cool*win*(day*1.5+.085)*through*exp(-.20*ray);
-    light+=specLight*(m*.77+fres*.26+.032)*(1.-r*.81)*ao;
+    // Metals tint what they reflect by their own colour, so dark metal stays dark.
+    light+=specLight*mix(vec3(.032+fres*.26),c*.85,m)*(1.-r*.81)*ao;
     if(capture>.5 && (m>.25||r<.48||P.y<.012)){
       vec3 lo=vec3(bounds.x,0.,bounds.z),hi=vec3(bounds.y,2.815,bounds.w);
       vec3 plane=mix(lo,hi,step(vec3(0.),q));
