@@ -66,3 +66,28 @@ body.crate nav,body.crate #pad{visibility:hidden}
 #crate .keys a:hover{background:#3be477;color:#0b130d}
 .site .tint,.site .haze{position:absolute;inset:0;pointer-events:none}
 .site .tint{mix-blend-mode:multiply}
+#fridge{position:fixed;inset:0;z-index:3;display:grid;place-items:center;background:#0d0c0a8c;backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px);user-select:text;-webkit-user-select:text;--paper:#fff3a3;--hand:"Segoe Print","Bradley Hand","Marker Felt","Chalkboard SE","Comic Sans MS",cursive}
+#fridge[hidden]{display:none}
+#fridge>*{display:none;flex-direction:column;align-items:center;gap:12px;width:min(340px,90vw)}
+#fridge[data-mode=compose] .compose,#fridge[data-mode=read] .read,#fridge[data-mode=thanks] .thanks{display:flex}
+#fridge .sheet{position:relative;box-sizing:border-box;width:100%;aspect-ratio:1;background:var(--paper);color:#2b2620;padding:42px 26px 22px;box-shadow:0 14px 40px #000a;transform:rotate(-1.2deg);display:flex;flex-direction:column;font-family:var(--hand)}
+#fridge .sheet::before{content:"";position:absolute;top:12px;left:50%;width:22px;height:22px;margin-left:-11px;border-radius:50%;background:radial-gradient(circle at 40% 35%,#ff9b87,#b8322b 70%);box-shadow:0 2px 3px #0005}
+#fridge textarea,#fridge .sheet input{font:22px/1.3 var(--hand);color:#2b2620;background:transparent;border:0;outline:0;resize:none;padding:0;width:100%}
+#fridge textarea{flex:1}
+#fridge .sheet input{font-size:17px;text-align:right;border-top:1px dashed #2b262033;padding-top:8px}
+#fridge textarea::placeholder,#fridge .sheet input::placeholder{color:#2b262080}
+#fridge .read .text{flex:1;margin:0;font-size:24px;line-height:1.3;overflow:auto;overflow-wrap:anywhere;white-space:pre-wrap}
+#fridge .thanks .text{margin:auto 0;font-size:21px;line-height:1.35}
+#fridge .by{margin:6px 0 0;text-align:right;font-size:18px}
+#fridge .colors{display:flex;gap:9px}
+#fridge .colors button{width:26px;height:26px;padding:0;border-radius:50%;border:2px solid #0003}
+#fridge .colors button[aria-checked=true]{border-color:#fff;box-shadow:0 0 0 2px #0008}
+#fridge .hint,#fridge .error{margin:0;font-size:13px;color:#d6d0c6;text-align:center;line-height:1.4}
+#fridge .error{color:#ffb4a6;min-height:0}
+#fridge .error:empty{display:none}
+#fridge .hint:empty{display:none}
+#fridge .keys{display:flex;gap:8px}
+#fridge .keys button{position:static}
+#fridge .keys .yes{background:#f9f7f2;color:#231f19}
+#fridge .trap{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+body.fridge nav,body.fridge #pad{visibility:hidden}
