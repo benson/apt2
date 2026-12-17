@@ -10,12 +10,12 @@
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <meta name="description" content="fly around an interactive 3d twin of my brooklyn apartment.">
 <meta property="og:image" content="https://bensonperry.com/apt2/assets/view.jpg">
-<link rel="stylesheet" href="./style.css?v=12">
+<link rel="stylesheet" href="./style.css?v=13">
 </head>
 <body>
 <canvas id="view" tabindex="0" aria-label="apartment"></canvas>
 <header><a href="/">← benson<span> perry</span></a> <i>/</i> apartment</header>
-<div id="toolbar"><button id="sound" aria-pressed="true" title="mute / unmute (m)">sound on</button><button id="menu" aria-controls="controls" aria-expanded="false">menu</button></div>
+<div id="toolbar"><button id="sound" aria-pressed="true" title="mute / unmute (m)">sound on</button><button id="menu" aria-controls="controls" aria-expanded="false" aria-keyshortcuts="Escape">menu <kbd class="mouse">esc</kbd></button></div>
 <aside id="controls" hidden>
 <h2>lights, hue &amp; time</h2>
 <div><button data-light="living">living</button><button data-light="office">office</button><button data-light="bedroom">bedroom</button></div>
@@ -32,6 +32,6 @@
 <nav aria-label="room viewpoints"></nav>
 <div id="aim" hidden></div>
 <div id="load" role="status"><div>loading apartment…<progress max="1" value=".06"></progress></div></div>
-<script type="module" src="apt.js?v=35"></script>
+<script type="module" src="apt.js?v=36"></script>
 </body>
 </html>

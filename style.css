@@ -24,6 +24,8 @@ output{display:block;margin:17px 0 8px;color:#ede8df;font:12px monospace}
 aside p{color:#cec9c1;font-size:14px;line-height:1.5;margin:0}
 aside p.keys{color:#ede8df;margin-bottom:8px}
 kbd{font:12px monospace;padding:1px 5px;border:1px solid #fff4;border-radius:3px}
+#menu kbd{font-size:11px;margin-left:4px;opacity:.75;vertical-align:1px}
+#menu[aria-expanded=true] kbd{border-color:#0004}
 #aim{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);width:5px;height:5px;border:1px solid #2227;border-radius:50%;background:white;pointer-events:none}
 #aim.hot{width:11px;height:11px;border:2px solid white;box-shadow:0 0 3px #000;background:transparent}
 #load{display:grid;place-items:center;background:#191815;z-index:4;font-size:21px;text-align:center}
