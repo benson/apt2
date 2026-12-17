@@ -15,7 +15,7 @@
 <body>
 <canvas id="view" tabindex="0" aria-label="apartment"></canvas>
 <header><a href="/">← benson<span> perry</span></a> <i>/</i> apartment</header>
-<div id="toolbar"><button id="sound" aria-pressed="false">sound off</button><button id="menu" aria-controls="controls" aria-expanded="false">menu</button></div>
+<div id="toolbar"><button id="sound" aria-pressed="true" title="mute / unmute (n)">sound on</button><button id="menu" aria-controls="controls" aria-expanded="false">menu</button></div>
 <aside id="controls" hidden>
 <h2>lights, hue &amp; time</h2>
 <div><button data-light="living">living</button><button data-light="office">office</button><button data-light="bedroom">bedroom</button></div>
@@ -24,13 +24,13 @@
 <div><button data-time="live">live</button><button data-time="day">day</button><button data-time="dusk">dusk</button><button data-time="night">night</button></div>
 <div><button id="reset">reset room</button></div>
 <output id="stats"></output>
-<p class="mouse">click viewport to fly · wasd move · click switches/tv/blinds/links · g grab · lmb throw · rmb drop · r reset · t tidbyt · f fan · m mirrors</p>
+<p class="mouse">click viewport to fly · wasd move · click switches/tv/blinds/links · g grab · lmb throw · rmb drop · r reset · t tidbyt · f fan · m mirrors · n mute</p>
 <p class="touch">drag to look · pinch or hold ↑↓ to move · tap switches, tv, blinds &amp; ball</p>
 </aside>
 <div id="pad" class="touch"><button data-move="1" aria-label="move forward">↑</button><button data-move="-1" aria-label="move backward">↓</button></div>
 <nav aria-label="room viewpoints"></nav>
 <div id="aim" hidden></div>
 <div id="load" role="status"><div>loading apartment…<progress max="1" value=".06"></progress></div></div>
-<script type="module" src="apt.js?v=18"></script>
+<script type="module" src="apt.js?v=19"></script>
 </body>
 </html>
