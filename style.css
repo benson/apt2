@@ -50,3 +50,6 @@ header,#toolbar{z-index:2}
 #crate .keys button{min-width:46px;font-size:17px}
 #crate .keys [data-play]{min-width:96px}
 body.crate nav,body.crate #pad{visibility:hidden}
+#sites{position:fixed;inset:0;pointer-events:none;overflow:hidden}
+.site{background:#000;box-sizing:border-box}
+.site iframe{display:block;border:0;background:#fff}

@@ -10,7 +10,7 @@
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <meta name="description" content="fly around an interactive 3d twin of my brooklyn apartment.">
 <meta property="og:image" content="https://bensonperry.com/apt2/assets/view.jpg">
-<link rel="stylesheet" href="./style.css?v=7">
+<link rel="stylesheet" href="./style.css?v=8">
 </head>
 <body>
 <canvas id="view" tabindex="0" aria-label="apartment"></canvas>
@@ -24,13 +24,13 @@
 <div><button data-time="live">live</button><button data-time="day">day</button><button data-time="dusk">dusk</button><button data-time="night">night</button></div>
 <div><button id="reset">reset room</button></div>
 <output id="stats"></output>
-<p class="mouse">click viewport to fly · wasd move · click switches/tv/blinds/links · g grab · lmb throw · rmb drop · r reset · t tidbyt · f fan · m mirrors · n mute</p>
+<p class="mouse">click viewport to fly · wasd move · click switches/tv/blinds/links · wheel over a monitor scrolls it · g grab · lmb throw · rmb drop · r reset · t tidbyt · f fan · m mirrors · n mute</p>
 <p class="touch">drag to look · pinch or hold ↑↓ to move · tap switches, tv, blinds &amp; ball</p>
 </aside>
 <div id="pad" class="touch"><button data-move="1" aria-label="move forward">↑</button><button data-move="-1" aria-label="move backward">↓</button></div>
 <nav aria-label="room viewpoints"></nav>
 <div id="aim" hidden></div>
 <div id="load" role="status"><div>loading apartment…<progress max="1" value=".06"></progress></div></div>
-<script type="module" src="apt.js?v=22"></script>
+<script type="module" src="apt.js?v=23"></script>
 </body>
 </html>
