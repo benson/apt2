@@ -10,21 +10,17 @@
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <meta name="description" content="fly around an interactive 3d twin of my brooklyn apartment.">
 <meta property="og:image" content="https://bensonperry.com/apt2/assets/view.jpg">
-<link rel="stylesheet" href="./style.css?v=13">
+<link rel="stylesheet" href="./style.css?v=14">
 </head>
 <body>
 <canvas id="view" tabindex="0" aria-label="apartment"></canvas>
 <header><a href="/">← benson<span> perry</span></a> <i>/</i> apartment</header>
-<div id="toolbar"><button id="sound" aria-pressed="true" title="mute / unmute (m)">sound on</button><button id="menu" aria-controls="controls" aria-expanded="false" aria-keyshortcuts="Escape">menu <kbd class="mouse">esc</kbd></button></div>
+<div id="toolbar"><button id="menu" aria-controls="controls" aria-expanded="false" aria-keyshortcuts="Escape">menu <kbd class="mouse">esc</kbd></button></div>
 <aside id="controls" hidden>
-<h2>lights, hue &amp; time</h2>
-<div><button data-light="living">living</button><button data-light="office">office</button><button data-light="bedroom">bedroom</button></div>
-<div><button data-light="kitchen_uc">under-cab</button><button data-light="kitchen_ceil">kitchen</button><button id="fan">fan: lazy</button></div>
-<div><button id="hue">hue bars</button><button id="monitors">monitors</button><button id="master">all lights off</button></div>
-<div><button data-time="live">live</button><button data-time="day">day</button><button data-time="dusk">dusk</button><button data-time="night">night</button></div>
-<div><button id="reset">reset room</button></div>
+<div class="row"><button id="master" aria-keyshortcuts="L"><span>all lights off</span> <kbd class="mouse">l</kbd></button></div>
+<div class="row"><button id="reset" aria-keyshortcuts="R"><span>reset room</span> <kbd class="mouse">r</kbd></button></div>
+<div class="row"><button id="sound" aria-pressed="true" aria-keyshortcuts="M"><span>sound on</span> <kbd class="mouse">m</kbd></button></div>
 <output id="stats"></output>
-<p class="mouse keys"><kbd>m</kbd> mute · <kbd>l</kbd> lights on/off · <kbd>r</kbd> reset · <kbd>esc</kbd> menu</p>
 <p class="mouse">click viewport to fly · wasd move · q/e or ctrl/space down/up · click switches, tv, blinds &amp; links · wheel over a monitor scrolls it · click to grab, lmb throw, rmb drop</p>
 <p class="touch">drag to look · pinch or hold ↑↓ to move · tap switches, tv, blinds &amp; ball</p>
 </aside>
@@ -32,6 +28,6 @@
 <nav aria-label="room viewpoints"></nav>
 <div id="aim" hidden></div>
 <div id="load" role="status"><div>loading apartment…<progress max="1" value=".06"></progress></div></div>
-<script type="module" src="apt.js?v=37"></script>
+<script type="module" src="apt.js?v=38"></script>
 </body>
 </html>
