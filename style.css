@@ -40,3 +40,5 @@ aside button{min-height:38px}
 }
 @media(min-width:761px) and (max-width:1130px){nav button{font-size:13px;padding:7px 9px}}
 @media(min-width:761px) and (max-width:970px){nav{justify-content:flex-start;overflow:auto;flex-wrap:nowrap;scrollbar-width:none}}
+#record{position:fixed;font:inherit;color:#f3efe6;left:50%;bottom:calc(var(--bottom) + 56px);transform:translateX(-50%);background:var(--bg);border:1px solid #ffffff25;border-radius:32px;padding:8px 16px;box-shadow:0 2px 12px #1b130817;pointer-events:none;white-space:nowrap;max-width:90vw;overflow:hidden;text-overflow:ellipsis}
+#record[hidden]{display:none}
