@@ -40,5 +40,13 @@ aside button{min-height:38px}
 }
 @media(min-width:761px) and (max-width:1130px){nav button{font-size:13px;padding:7px 9px}}
 @media(min-width:761px) and (max-width:970px){nav{justify-content:flex-start;overflow:auto;flex-wrap:nowrap;scrollbar-width:none}}
-#record{position:fixed;font:inherit;color:#f3efe6;left:50%;bottom:calc(var(--bottom) + 56px);transform:translateX(-50%);background:var(--bg);border:1px solid #ffffff25;border-radius:32px;padding:8px 16px;box-shadow:0 2px 12px #1b130817;pointer-events:none;white-space:nowrap;max-width:90vw;overflow:hidden;text-overflow:ellipsis}
-#record[hidden]{display:none}
+header,#toolbar{z-index:2}
+#crate{position:fixed;inset:0;z-index:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:12px;padding-bottom:calc(var(--bottom) + 8px);touch-action:none;user-select:none}
+#crate[hidden]{display:none}
+#crate .now{text-align:center;color:#f3efe6;text-shadow:0 1px 6px #000;pointer-events:none;max-width:90vw}
+#crate .now b{display:block;font-size:21px;font-weight:normal}
+#crate .now span{color:#cfc8bb;font-size:14px}
+#crate .keys{display:flex;gap:8px}
+#crate .keys button{min-width:46px;font-size:17px}
+#crate .keys [data-play]{min-width:96px}
+body.crate nav,body.crate #pad{visibility:hidden}
