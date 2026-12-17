@@ -55,3 +55,5 @@ body.crate nav,body.crate #pad{visibility:hidden}
 .site iframe{display:block;border:0;background:#fff}
 #crate .keys a{display:flex;align-items:center;background:#1db954;color:#0b130d;border-radius:32px;padding:8px 14px;text-decoration:none;font-size:15px;box-shadow:0 2px 12px #1b130817}
 #crate .keys a:hover{background:#3be477;color:#0b130d}
+.site .tint,.site .haze{position:absolute;inset:0;pointer-events:none}
+.site .tint{mix-blend-mode:multiply}
