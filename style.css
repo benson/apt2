@@ -108,3 +108,5 @@ body.fridge nav,body.fridge #pad{visibility:hidden}
 #eggtoast{position:fixed;left:50%;top:calc(var(--top) + 54px);transform:translate(-50%,-6px);z-index:3;background:var(--bg);border:1px solid #ffffff25;border-radius:32px;padding:8px 16px;font-size:14px;color:#f6f2ea;pointer-events:none;opacity:0;transition:opacity .3s,transform .3s;max-width:86vw;text-align:center}
 #eggtoast.show{opacity:1;transform:translate(-50%,0)}
 @media(max-width:760px),(pointer:coarse){#eggs{padding:9px 11px}#egglist{right:10px}#eggtoast{top:calc(var(--top) + 52px)}}
+/* On a short landscape phone the open menu covers the move buttons; hide them while it is open. */
+@media (max-height:500px){body:has(#controls:not([hidden])) #pad{visibility:hidden}}
