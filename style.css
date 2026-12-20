@@ -110,3 +110,19 @@ body.fridge nav,body.fridge #pad{visibility:hidden}
 @media(max-width:760px),(pointer:coarse){#eggs{padding:9px 11px}#egglist{right:10px}#eggtoast{top:calc(var(--top) + 52px)}}
 /* On a short landscape phone the open menu covers the move buttons; hide them while it is open. */
 @media (max-height:500px){body:has(#controls:not([hidden])) #pad{visibility:hidden}}
+#fridge .camera,#fridge .read.photo .sheet{display:none}
+#fridge[data-mode=camera] .camera{display:flex}
+#fridge .read .print{display:none}
+#fridge .read.photo .print{display:flex}
+#fridge .print{box-sizing:border-box;width:min(300px,78vw);background:#f7f5ef;padding:7% 7% 0;flex-direction:column;display:flex;box-shadow:0 14px 40px #000a;transform:rotate(1deg);font-family:var(--hand);color:#2b2620}
+#fridge .shot{position:relative;aspect-ratio:1;background:#2a2a2c;overflow:hidden}
+#fridge .shot video,#fridge .shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#fridge .shot video{transform:scaleX(-1)}
+#fridge .camera .shot img,#fridge .camera[data-state=shot] .shot video{display:none}
+#fridge .camera[data-state=shot] .shot img{display:block}
+#fridge .camerr{position:absolute;inset:0;display:grid;place-items:center;margin:0;padding:18px;text-align:center;color:#ddd;font:14px Georgia,serif}
+#fridge .camerr:empty{display:none}
+#fridge .print input,#fridge .print .caption{font:18px/1.3 var(--hand);color:#2b2620;background:transparent;border:0;outline:0;text-align:center;width:100%;margin:0;padding:12px 0 16px;min-height:24px}
+#fridge .print input::placeholder{color:#2b262080}
+#fridge .camera [data-send],#fridge .camera [data-retake],#fridge .camera[data-state=shot] [data-snap],#fridge .camera[data-state=blocked] [data-snap]{display:none}
+#fridge .camera[data-state=shot] [data-send],#fridge .camera[data-state=shot] [data-retake],#fridge .camera[data-state=blocked] [data-retake]{display:inline-block}
