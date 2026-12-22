@@ -2,7 +2,7 @@
 body{margin:0;background:#191815;color:#fff;user-select:none;-webkit-user-select:none;overscroll-behavior:none}
 canvas,#load{position:fixed;inset:0;width:100%;height:100%;touch-action:none;outline:none}
 button,a{font:inherit;color:inherit;cursor:pointer;text-decoration:none;-webkit-tap-highlight-color:transparent}
-header,#toolbar,nav,#pad,aside{position:fixed}
+header,#toolbar,#pad,aside{position:fixed}
 header,button,aside{background:var(--bg);border:1px solid #ffffff25;border-radius:32px;padding:8px 14px;box-shadow:0 2px 12px #1b130817}
 header{top:var(--top);left:20px}
 header i{color:#aaa49b;margin:0 5px}
@@ -14,8 +14,6 @@ button:focus-visible,a:focus-visible{outline:2px solid white;outline-offset:3px}
 button:active{transform:scale(.97)}
 @media(hover:hover){button:hover{background:#36332f}}
 button[aria-current=true],button[aria-pressed=true],button[aria-expanded=true]{background:#f9f7f2;color:#231f19}
-nav{display:flex;justify-content:center;gap:6px;bottom:var(--bottom);width:calc(100% - 32px);left:16px;flex-wrap:wrap}
-nav button{font-size:14px;padding:7px 12px}
 aside{top:50%;left:50%;transform:translate(-50%,-50%);border-radius:20px;box-sizing:border-box;width:min(366px,94vw);padding:18px;backdrop-filter:blur(14px);z-index:2;max-height:calc(100dvh - 95px);overflow:auto}
 h2{font:inherit;font-size:18px;margin:0 0 14px}
 aside>div{display:flex;gap:5px;margin:6px 0}
@@ -38,15 +36,11 @@ progress{width:210px;height:4px;display:block;margin-top:16px;accent-color:white
 .touch{display:block}.mouse,header span{display:none}
 header{left:10px}#toolbar{right:10px}
 header,#toolbar button{padding:9px 11px;font-size:14px}
-#pad{right:16px;bottom:calc(var(--bottom) + 63px)}
+#pad{right:16px;bottom:var(--bottom)}
 #pad button{display:block;width:52px;height:52px;margin-top:9px;font-size:24px;touch-action:none}
-nav{width:100%;left:0;box-sizing:border-box;padding:0 12px;justify-content:flex-start;overflow:auto;flex-wrap:nowrap;scrollbar-width:none}
-nav button{min-height:39px}
 aside{width:94vw}
 aside button{min-height:38px}
 }
-@media(min-width:761px) and (max-width:1130px){nav button{font-size:13px;padding:7px 9px}}
-@media(min-width:761px) and (max-width:970px){nav{justify-content:flex-start;overflow:auto;flex-wrap:nowrap;scrollbar-width:none}}
 header,#toolbar{z-index:2}
 #crate{position:fixed;inset:0;z-index:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:12px;padding-bottom:calc(var(--bottom) + 8px);touch-action:none;user-select:none}
 #crate[hidden]{display:none}
@@ -58,7 +52,7 @@ header,#toolbar{z-index:2}
 #crate .keys svg{width:14px;height:14px;fill:currentColor;flex:none}
 #crate .keys [data-play]{min-width:92px}
 #crate .keys [data-close]{width:40px;padding:0}
-body.crate nav,body.crate #pad{visibility:hidden}
+body.crate #pad{visibility:hidden}
 #sites{position:fixed;inset:0;pointer-events:none;overflow:hidden}
 .site{background:#000;box-sizing:border-box}
 .site iframe{display:block;border:0;background:#fff}
@@ -90,7 +84,7 @@ body.crate nav,body.crate #pad{visibility:hidden}
 #fridge .keys button{position:static}
 #fridge .keys .yes{background:#f9f7f2;color:#231f19}
 #fridge .trap{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
-body.fridge nav,body.fridge #pad{visibility:hidden}
+body.fridge #pad{visibility:hidden}
 #eggs{display:flex;align-items:center;gap:6px;font:13px monospace;padding:8px 12px;color:#ede8df}
 #eggs svg{width:10px;height:13px;fill:#ede8df;opacity:.85}
 #eggs.done svg{fill:#f4d35e;opacity:1}
