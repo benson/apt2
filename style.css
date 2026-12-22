@@ -30,7 +30,10 @@ aside .row button[aria-pressed=true] kbd{border-color:#0004}
 #aim{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);width:5px;height:5px;border:1px solid #2227;border-radius:50%;background:white;pointer-events:none}
 #aim.hot{width:11px;height:11px;border:2px solid white;box-shadow:0 0 3px #000;background:transparent}
 #load{display:grid;place-items:center;background:#191815;z-index:4;font-size:21px;text-align:center}
-progress{width:210px;height:4px;display:block;margin-top:16px;accent-color:white}
+progress{width:210px;height:4px;display:block;margin:16px auto 0;accent-color:white}
+/* Fade the film's edges so a slightly different decoded black never shows as a box. */
+#load video{display:block;width:min(320px,80vw,60vh);height:auto;margin:0 auto 10px;pointer-events:none;-webkit-mask:radial-gradient(closest-side,#000 88%,#0000);mask:radial-gradient(closest-side,#000 88%,#0000)}
+#load video::-webkit-media-controls-start-playback-button{display:none}
 .touch{display:none}
 @media(max-width:760px),(pointer:coarse){
 .touch{display:block}.mouse,header span{display:none}
