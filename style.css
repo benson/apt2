@@ -45,22 +45,26 @@ aside{width:94vw}
 aside button{min-height:38px}
 }
 header,#toolbar{z-index:2}
-#crate{position:fixed;inset:0;z-index:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:12px;padding-bottom:calc(var(--bottom) + 8px);touch-action:none;user-select:none}
-#crate[hidden]{display:none}
-#crate .now{text-align:center;color:#f6f2ea;pointer-events:none;max-width:88vw;font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;text-shadow:0 1px 3px #000c;-webkit-font-smoothing:antialiased}
-#crate .now b{display:block;font-size:19px;font-weight:600;letter-spacing:-.01em;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-#crate .now span{display:block;color:#d6cfc3;font-size:13.5px;margin-top:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-#crate .keys{display:flex;gap:8px;align-items:stretch;font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;font-size:15px}
-#crate .keys button,#crate .keys a{display:flex;align-items:center;justify-content:center;gap:7px;min-height:40px;box-sizing:border-box;font:inherit}
-#crate .keys svg{width:14px;height:14px;fill:currentColor;flex:none}
-#crate .keys [data-play]{min-width:92px}
-#crate .keys [data-close]{width:40px;padding:0}
-body.crate #pad{visibility:hidden}
+:is(#crate,#deckbox){position:fixed;inset:0;z-index:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:12px;padding-bottom:calc(var(--bottom) + 8px);touch-action:none;user-select:none}
+:is(#crate,#deckbox)[hidden]{display:none}
+:is(#crate,#deckbox) .now{text-align:center;color:#f6f2ea;pointer-events:none;max-width:88vw;font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;text-shadow:0 1px 3px #000c;-webkit-font-smoothing:antialiased}
+:is(#crate,#deckbox) .now b{display:block;font-size:19px;font-weight:600;letter-spacing:-.01em;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+:is(#crate,#deckbox) .now span{display:block;color:#d6cfc3;font-size:13.5px;margin-top:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+:is(#crate,#deckbox) .keys{display:flex;gap:8px;align-items:stretch;font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;font-size:15px}
+:is(#crate,#deckbox) .keys :is(button,a){display:flex;align-items:center;justify-content:center;gap:7px;min-height:40px;box-sizing:border-box;font:inherit}
+:is(#crate,#deckbox) .keys svg{width:14px;height:14px;fill:currentColor;flex:none}
+:is(#crate,#deckbox) .keys [data-play]{min-width:92px}
+:is(#crate,#deckbox) .keys [data-close]{width:40px;padding:0}
+body:is(.crate,.deckbox) #pad{visibility:hidden}
 #sites{position:fixed;inset:0;pointer-events:none;overflow:hidden}
 .site{background:#000;box-sizing:border-box}
 .site iframe{display:block;border:0;background:#fff}
-#crate .keys a{display:flex;align-items:center;background:#1db954;color:#0b130d;border-radius:32px;padding:8px 14px;text-decoration:none;font-size:15px;box-shadow:0 2px 12px #1b130817}
-#crate .keys a:hover{background:#3be477;color:#0b130d}
+:is(#crate,#deckbox) .keys a{display:flex;align-items:center;background:#1db954;color:#0b130d;border-radius:32px;padding:8px 14px;text-decoration:none;font-size:15px;box-shadow:0 2px 12px #1b130817}
+:is(#crate,#deckbox) .keys a:hover{background:#3be477;color:#0b130d}
+#deckbox .keys a{background:#f9f7f2;color:#231f19}
+#deckbox .keys a:hover{background:#fff;color:#231f19}
+#deckbox{cursor:grab}
+#deckbox:active{cursor:grabbing}
 .site .tint,.site .haze{position:absolute;inset:0;pointer-events:none}
 .site .tint{mix-blend-mode:multiply}
 #fridge{position:fixed;inset:0;z-index:3;display:grid;place-items:center;background:#0d0c0a8c;backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px);user-select:text;-webkit-user-select:text;--paper:#fff3a3;--hand:"Segoe Print","Bradley Hand","Marker Felt","Chalkboard SE","Comic Sans MS",cursive}
