@@ -64,6 +64,7 @@ body.crate #pad{visibility:hidden}
 .site .tint,.site .haze{position:absolute;inset:0;pointer-events:none}
 .site .tint{mix-blend-mode:multiply}
 #fridge{position:fixed;inset:0;z-index:3;display:grid;place-items:center;background:#0d0c0a8c;backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px);user-select:text;-webkit-user-select:text;--paper:#fff3a3;--hand:"Segoe Print","Bradley Hand","Marker Felt","Chalkboard SE","Comic Sans MS",cursive}
+#fridge{outline:0}
 #fridge[hidden]{display:none}
 #fridge>*{display:none;flex-direction:column;align-items:center;gap:12px;width:min(340px,90vw)}
 #fridge[data-mode=compose] .compose,#fridge[data-mode=read] .read,#fridge[data-mode=thanks] .thanks{display:flex}
@@ -123,3 +124,10 @@ body.fridge #pad{visibility:hidden}
 #fridge .print input::placeholder{color:#2b262080}
 #fridge .camera [data-send],#fridge .camera [data-retake],#fridge .camera[data-state=shot] [data-snap],#fridge .camera[data-state=blocked] [data-snap]{display:none}
 #fridge .camera[data-state=shot] [data-send],#fridge .camera[data-state=shot] [data-retake],#fridge .camera[data-state=blocked] [data-retake]{display:inline-block}
+#pinned{position:fixed;inset:0;z-index:3;overflow:auto;overscroll-behavior:contain;touch-action:pan-y;display:flex;flex-direction:column;align-items:center;background:#0d0c0a8c;backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px);outline:0}
+#pinned[hidden]{display:none}
+#pinned img{display:block;width:min(820px,94vw);height:auto;flex:none;margin:24px 0 16px;background:#fff;box-shadow:0 14px 40px #000a}
+#pinned .keys{position:sticky;bottom:0;display:flex;gap:8px;padding:0 0 max(16px,env(safe-area-inset-bottom))}
+#pinned .keys button,#pinned .keys a{position:static;display:flex;align-items:center;min-height:40px;box-sizing:border-box;padding:8px 16px;border-radius:32px;font:15px Georgia,serif;text-decoration:none;box-shadow:0 2px 12px #0006}
+#pinned .keys a{background:#f9f7f2;color:#231f19}
+body.pinned #pad{visibility:hidden}
